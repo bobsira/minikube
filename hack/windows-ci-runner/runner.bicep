@@ -125,7 +125,7 @@ resource virtualMachine 'Microsoft.Compute/virtualMachines@2023-09-01' = {
       imageReference: {
         publisher: 'MicrosoftWindowsDesktop'
         offer: 'windows-11'
-        sku: 'win11-24h2-pro'
+        sku: 'win11-26h2-pro'
         version: 'latest'
       }
       osDisk: {
